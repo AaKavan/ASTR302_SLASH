@@ -8,22 +8,23 @@ The structure is as follows:
 ```
 $ tree -d
 .
-└── data
-    ├── reduced
-    ├── slash
-    │   ├── 02nov26
-    │   │   ├── nov02_26
-    │   │   │   └── raw
-    │   │   └── nov02_26_w
-    │   ├── 03nov26
-    │   │   ├── nov03_26
-    │   │   │   └── raw
-    │   │   └── nov03_26_w
-    │   ├── 16oct26
-    │   │   ├── oct16_2026
-    │   │   │   └── raw
-    │   │   └── oct16_2026_w
-    │   ├── rflat3
-    │   └── SN.raw
-    └── text_files
+├── data
+│   ├── reduced
+│   └── slash
+│       ├── 02nov26
+│       │   ├── nov02_26
+│       │   │   └── raw
+│       │   └── nov02_26_w
+│       ├── 03nov26
+│       │   ├── nov03_26
+│       │   │   └── raw
+│       │   └── nov03_26_w
+│       ├── 16oct26
+│       │   ├── oct16_2026
+│       │   │   └── raw
+│       │   └── oct16_2026_w
+│       ├── rflat3
+│       └── SN.raw
+├── figs
+└── text_files
 ```
